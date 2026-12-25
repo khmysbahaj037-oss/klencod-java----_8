@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android">
+
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F2142821"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="وقت الاستغفار"
+        android:textColor="#D4AF37"
+        android:textSize="22sp"
+        android:layout_marginBottom="16dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="أستغفر الله العظيم وأتوب إليه"
+        android:textColor="#FFFFFF"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginBottom="40dp" />
+
+    <Button
+        android:id="@+id/btnCount"
+        android:layout_width="170dp"
+        android:layout_height="170dp"
+        android:text="0 / 10"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:textColor="#142821"
+        android:backgroundTint="#D4AF37" />
+
+</LinearLayout>
